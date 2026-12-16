@@ -1,4 +1,4 @@
-"""ETL: vgsales.csv -> SQLite star schema (vgsales.db).
+"""ETL: load vgsales.csv into a SQLite star schema (vgsales.db).
 
 Star schema
   fact_sales(game_key, platform_key, genre_key, publisher_key, year_key, region_key, sales_millions)
