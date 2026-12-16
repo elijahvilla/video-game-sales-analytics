@@ -4,7 +4,7 @@ Time-based split: train on titles released <= 2012, test on 2013-2016 (simulates
 Target: log1p(regional sales, millions). Metrics reported on the original scale (millions of units).
 Compared against a naive baseline (training median per region).
 
-Usage: python model.py   -> prints metrics and writes results/model_metrics.csv
+Usage: python model.py (prints metrics and writes results/model_metrics.csv)
 """
 from pathlib import Path
 
