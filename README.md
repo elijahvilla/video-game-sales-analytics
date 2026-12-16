@@ -6,7 +6,7 @@ This project takes about 16,000 games released between 1980 and 2016, loads them
 
 ## Interactive dashboard
 
-**[Open it on Tableau Public](https://public.tableau.com/app/profile/elijah.villa/viz/vgsales_dashboard_17954664879300/VideoGameSales1980-2016)**. You can filter by region and decade, and clicking a genre in the heatmap filters the rest of the dashboard.
+[Open it on Tableau Public](https://public.tableau.com/app/profile/elijah.villa/viz/vgsales_dashboard_17954664879300/VideoGameSales1980-2016). You can filter by region and decade, and clicking a genre in the heatmap filters the rest of the dashboard.
 
 [![Tableau dashboard](docs/tableau_dashboard.png)](https://public.tableau.com/app/profile/elijah.villa/viz/vgsales_dashboard_17954664879300/VideoGameSales1980-2016)
 
