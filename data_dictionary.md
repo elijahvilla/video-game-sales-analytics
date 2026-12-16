@@ -1,7 +1,7 @@
 # Data Dictionary: `vgsales.db` (SQLite star schema)
 
-Grain of the fact table: **one row per game x region** (16,187 games x 4 regions = 64,748 rows).
-Sales are in **millions of units** (physical retail, as tracked by VGChartz).
+Grain of the fact table: one row per game and region (16,187 games x 4 regions = 64,748 rows).
+Sales are in millions of units (physical retail, as tracked by VGChartz).
 
 ## fact_sales
 | Column | Type | Description |
@@ -31,7 +31,7 @@ Sales are in **millions of units** (physical retail, as tracked by VGChartz).
 | Column | Type | Description |
 |---|---|---|
 | year_key | INTEGER | Surrogate key |
-| year | INTEGER | Release year, 1980–2016 |
+| year | INTEGER | Release year, 1980 to 2016 |
 | decade | TEXT | e.g. `2000s` |
 
 ## dim_region
